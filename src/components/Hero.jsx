@@ -4,7 +4,7 @@ const Hero = () => {
   return (
     <section
       id="home"
-      className="relative w-full min-h-screen flex items-center justify-center text-center bg-cover bg-center"
+      className="relative w-full min-h-[60vh] md:min-h-screen flex items-center justify-center text-center bg-cover bg-center"
       style={{ backgroundImage: "url('/images/fondo_nails.jpg')" }}>
       <div className="absolute inset-0 bg-black bg-opacity-40"></div>
       <div className="relative z-10 p-6 max-w-3xl mx-auto">
