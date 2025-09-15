@@ -1,0 +1,54 @@
+# Archivos de sistema operativo
+.DS_Store
+Thumbs.db
+create-module.bat
+deploy.bat
+# Dependencias de Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+yarn.lock
+# Dependencias de Python
+__pycache__/
+*.pyc
+*.pyd
+.Python/
+venv/
+env/
+
+# Archivos de compilación y distribución
+build/
+dist/
+out/
+
+# Archivos de configuración de entorno
+.env
+.env.*
+.flaskenv
+
+# Archivos de logs
+*.log
+
+# Archivos de IDEs
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# Archivos temporales
+tmp/
+temp/
+protofiles/
+
+# Archivos de paquetes
+*.zip
+*.tar
+*.tar.gz
+*.rar
+
+# Archivos específicos del proyecto Satolink (añadir aquí si hay más)
+# Por ejemplo, si hay una carpeta de uploads:
+# uploads/
